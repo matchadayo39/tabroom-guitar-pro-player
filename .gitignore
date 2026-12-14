@@ -1,0 +1,4 @@
+__pycache__/
+static/vendor/*.SF2
+static/vendor/*.js
+static/vendor/*.part
